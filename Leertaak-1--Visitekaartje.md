@@ -11,10 +11,14 @@ In mijn schets heb ik meerdere kaartjes gemaakt naast de voorkant van het kaartj
 
 
 
-# Deeltaak 2 - Css tricks
+# Deeltaak 2 - Css basics
 Bij deeltaak 2 heb ik een nieuw schets gemaakt met daarin een iets uitgebreide visitekaartje.
 Mijn visitekaartje heeft meerdere kaarten gekregen en het idee is dat het een uitklapbare visitekaartje wordt. 
 Ik heb in mijn schets aangegeven hoe ik dat ging doen en wat voor codes ik daarvoor nodig zou hebben met html, css en een beetje javascript.
+De volgende selectors en properties heb ik gebruikt:
+- selectors: :hover en .card .button
+- properties: align-items, text-decoration, font-size
+
 
 <img width="660" alt="Screenshot leertaak 1 schets A K" src="https://user-images.githubusercontent.com/94745953/189317523-a9ea14d2-a1c5-46fd-b948-242a1e526883.png">
 
